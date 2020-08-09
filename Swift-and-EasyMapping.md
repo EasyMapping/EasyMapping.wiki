@@ -4,16 +4,16 @@ You can find all source code, with unit tests, inside EasyMappingSwiftExample di
 ## Example
 ```swift
 class Person: EKObjectModel {
-    var name : String!
-    var email: String!
+    var name : String?
+    var email: String?
     var car : Car?
-    var phones: [Phone]!
+    var phones: [Phone]?
 }
 
 class Car: EKObjectModel {
-    var model : String!
-    var year : String!
-    var createdAt : NSDate!
+    var model : String?
+    var year : String?
+    var createdAt : NSDate?
 }
 
 class Phone: EKObjectModel {
